@@ -21,7 +21,7 @@ git fetch --depth=1 https://github.com/RazeLighter777/pinpam.git "$revision"
 git checkout -q --detach "$revision"
 
 ### Create packaging directory
-cp -r "$repo_root/debian" .
+cp -R "$repo_root/debian" .
 
 ### Install Dependencies
 mk-build-deps --install --remove --tool 'apt-get -y --no-install-recommends' debian/control
