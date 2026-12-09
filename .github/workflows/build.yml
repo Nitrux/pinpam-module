@@ -18,6 +18,14 @@ jobs:
     steps:
       - name: Configure Debian snapshot
         run: |
+          cat > /etc/apt/sources.list.d/debian.sources <<'EOF_SOURCES'
+          Types: deb
+          URIs: http://snapshot.debian.org/archive/debian/20261105T143010Z
+          Suites: testing
+          Components: main
+          Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
+          Check-Valid-Until: no
+          EOF_SOURCES
           apt-get update
           apt-get install -y --no-install-recommends ca-certificates
           cat > /etc/apt/sources.list.d/debian.sources <<'EOF_SOURCES'
@@ -55,6 +63,14 @@ jobs:
     steps:
       - name: Configure Debian snapshot
         run: |
+          cat > /etc/apt/sources.list.d/debian.sources <<'EOF_SOURCES'
+          Types: deb
+          URIs: http://snapshot.debian.org/archive/debian/20261105T143010Z
+          Suites: testing
+          Components: main
+          Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
+          Check-Valid-Until: no
+          EOF_SOURCES
           apt-get update
           apt-get install -y --no-install-recommends ca-certificates
           cat > /etc/apt/sources.list.d/debian.sources <<'EOF_SOURCES'
