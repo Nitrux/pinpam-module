@@ -20,7 +20,7 @@ jobs:
         run: |
           cat > /etc/apt/sources.list.d/debian.sources <<'EOF_SOURCES'
           Types: deb
-          URIs: http://snapshot.debian.org/archive/debian/20261105T143010Z
+          URIs: http://snapshot.debian.org/archive/debian/20261217T083433Z
           Suites: testing
           Components: main
           Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
@@ -30,7 +30,7 @@ jobs:
           apt-get install -y --no-install-recommends ca-certificates
           cat > /etc/apt/sources.list.d/debian.sources <<'EOF_SOURCES'
           Types: deb
-          URIs: https://snapshot.debian.org/archive/debian/20261105T143010Z
+          URIs: https://snapshot.debian.org/archive/debian/20261217T083433Z
           Suites: testing
           Components: main
           Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
@@ -65,7 +65,7 @@ jobs:
         run: |
           cat > /etc/apt/sources.list.d/debian.sources <<'EOF_SOURCES'
           Types: deb
-          URIs: http://snapshot.debian.org/archive/debian/20261105T143010Z
+          URIs: http://snapshot.debian.org/archive/debian/20261217T083433Z
           Suites: testing
           Components: main
           Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
@@ -75,7 +75,7 @@ jobs:
           apt-get install -y --no-install-recommends ca-certificates
           cat > /etc/apt/sources.list.d/debian.sources <<'EOF_SOURCES'
           Types: deb
-          URIs: https://snapshot.debian.org/archive/debian/20261105T143010Z
+          URIs: https://snapshot.debian.org/archive/debian/20261217T083433Z
           Suites: testing
           Components: main
           Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
